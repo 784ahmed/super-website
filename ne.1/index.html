@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<!-- This is the MAIN page visitors see first -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelPioneer | Graphic Design Portfolio</title>
+    
+    <!-- Styling files - these make the page look pretty -->
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script> <!-- Helper for quick styling -->
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script> <!-- For icons -->
+    
+    <!-- Google Fonts - makes text look nice -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="site min-h-screen font-poppins text-white">
+    <!-- TOP NAVIGATION BAR - This is a reusable component -->
+    <custom-navbar></custom-navbar>
+    
+    <!-- MAIN CONTENT - Everything between navbar and footer -->
+    <main class="container mx-auto px-4 py-20">
+        
+        <!-- HERO SECTION - The big welcome area -->
+        <section id="home" class="glass-card mb-20 p-8 rounded-3xl">
+            <div class="flex flex-col md:flex-row items-center gap-8">
+                <div class="md:w-1/2">
+                    <!-- Logo -->
+                    <div class="logo-container mb-6">
+                        <div class="text-4xl font-bold font-playfair">PP</div>
+                    </div>
+                    
+                    <!-- Main heading -->
+                    <h1 class="text-4xl md:text-6xl font-bold mb-4 font-playfair">Alex Rivera</h1>
+                    <h2 class="text-2xl md:text-3xl font-medium mb-6 text-purple-100">Creative Graphic Designer</h2>
+                    <p class="text-lg mb-8 opacity-90">Transforming ideas into visual masterpieces with a touch of magic and precision.</p>
+                    
+                    <!-- Call to action button -->
+                    <a href="#contact" class="btn-primary">Let's Create Together</a>
+                </div>
+                
+                <!-- Profile picture (modern male portrait) -->
+                <div class="md:w-1/2">
+                    <div class="hero-image rounded-full overflow-hidden border-4 border-white/20">
+                        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80" alt="Modern portrait of a male designer" class="w-full h-auto">
+                    </div>
+                </div>
+            </div>
+        </section>
+<!-- Portfolio Section -->
+        <section id="work" class="glass-card mb-20 p-8 rounded-3xl">
+            <h2 class="text-3xl font-bold mb-12 text-center font-playfair">My Creative Work</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Portfolio Item 1 -->
+                <div class="portfolio-item">
+                    <img src="http://static.photos/abstract/640x360/1" alt="Project 1" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <h3>Brand Identity</h3>
+                        <p>Modern logo design</p>
+                    </div>
+                </div>
+                <!-- Portfolio Item 2 -->
+                <div class="portfolio-item">
+                    <img src="http://static.photos/minimal/640x360/2" alt="Project 2" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <h3>Packaging Design</h3>
+                        <p>Eco-friendly packaging</p>
+                    </div>
+                </div>
+                <!-- Portfolio Item 3 -->
+                <div class="portfolio-item">
+                    <img src="http://static.photos/technology/640x360/3" alt="Project 3" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <h3>Web Design</h3>
+                        <p>Tech startup website</p>
+                    </div>
+                </div>
+                <!-- Portfolio Item 4 -->
+                <div class="portfolio-item">
+                    <img src="http://static.photos/office/640x360/4" alt="Project 4" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <h3>Print Design</h3>
+                        <p>Corporate brochure</p>
+                    </div>
+                </div>
+                <!-- Portfolio Item 5 -->
+                <div class="portfolio-item">
+                    <img src="http://static.photos/education/640x360/5" alt="Project 5" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <h3>Illustration</h3>
+                        <p>Children's book art</p>
+                    </div>
+                </div>
+                <!-- Portfolio Item 6 -->
+                <div class="portfolio-item">
+                    <img src="http://static.photos/retail/640x360/6" alt="Project 6" class="portfolio-image">
+                    <div class="portfolio-overlay">
+                        <h3>Social Media</h3>
+                        <p>Marketing campaign</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="glass-card mb-20 p-8 rounded-3xl">
+            <div class="flex flex-col md:flex-row items-center gap-8">
+                <div class="md:w-1/3">
+                    <!-- About image (changed to modern male portrait) -->
+                    <img src="https://images.unsplash.com/photo-1545996124-f94e4cf7c9a2?auto=format&fit=crop&w=800&q=80" alt="About - portrait of a male designer" class="rounded-2xl shadow-lg">
+                </div>
+                <div class="md:w-2/3">
+                    <h2 class="text-3xl font-bold mb-6 font-playfair">About Me</h2>
+                    <p class="mb-4 text-lg">Hello! I'm Alex, a passionate graphic designer with over 8 years of experience creating visually stunning designs that tell compelling stories.</p>
+                    <p class="mb-4 text-lg">My journey began at the School of Visual Arts, where I developed a keen eye for detail and a love for typography. Since then, I've had the privilege of working with startups, established brands, and creative agencies.</p>
+                    <p class="mb-6 text-lg">When I'm not designing, you can find me exploring nature for inspiration or experimenting with new digital art techniques.</p>
+                    <div class="skills-container">
+                        <h3 class="text-xl font-semibold mb-3">My Skills</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-tag">Brand Identity</span>
+                            <span class="skill-tag">UI/UX Design</span>
+                            <span class="skill-tag">Typography</span>
+                            <span class="skill-tag">Illustration</span>
+                            <span class="skill-tag">Print Design</span>
+                            <span class="skill-tag">Packaging</span>
+                            <span class="skill-tag">Motion Graphics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="glass-card p-8 rounded-3xl">
+            <h2 class="text-3xl font-bold mb-8 text-center font-playfair">Let's Work Together</h2>
+            <div class="flex flex-col md:flex-row gap-8">
+                <div class="md:w-1/2">
+                    <form class="space-y-4">
+                        <div>
+                            <label for="name" class="block mb-1">Your Name</label>
+                            <input type="text" id="name" class="w-full glass-input" placeholder="John Doe">
+                        </div>
+                        <div>
+                            <label for="email" class="block mb-1">Email Address</label>
+                            <input type="email" id="email" class="w-full glass-input" placeholder="hello@example.com">
+                        </div>
+                        <div>
+                            <label for="message" class="block mb-1">Your Message</label>
+                            <textarea id="message" rows="5" class="w-full glass-input" placeholder="Tell me about your project..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary w-full">Send Message</button>
+                    </form>
+                </div>
+                <div class="md:w-1/2">
+                    <div class="contact-info glass-card-inner p-6 rounded-xl h-full">
+                        <h3 class="text-xl font-semibold mb-4">Contact Information</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-3">
+                                <i data-feather="mail"></i>
+                                <span>hello@pixelpioneer.design</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i data-feather="phone"></i>
+                                <span>+1 (555) 123-4567</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <i data-feather="map-pin"></i>
+                                <span>Brooklyn, New York</span>
+                            </div>
+                        </div>
+                        <div class="mt-8">
+                            <h3 class="text-xl font-semibold mb-4">Follow Me</h3>
+                            <div class="flex gap-4">
+                                <a href="#" class="social-icon" aria-label="Instagram">
+                                    <i data-feather="instagram"></i>
+                                </a>
+                                <a href="#" class="social-icon" aria-label="Dribbble">
+                                    <i data-feather="dribbble"></i>
+                                </a>
+                                <a href="#" class="social-icon" aria-label="Behance">
+                                    <i data-feather="figma"></i>
+                                </a>
+                                <a href="#" class="social-icon" aria-label="LinkedIn">
+                                    <i data-feather="linkedin"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- BOTTOM FOOTER - Another reusable component -->
+    <custom-footer></custom-footer>
+
+    <!-- JavaScript files - these make things interactive -->
+    <script src="components/navbar.js"></script> <!-- Makes the top navigation bar work -->
+    <script src="components/footer.js"></script> <!-- Makes the bottom footer work -->
+    <script src="script.js"></script> <!-- Makes the page interactive (smooth scrolling, etc.) -->
+    
+    <!-- This adds icons to the page -->
+    <script>
+        feather.replace(); // Adds little icons like mail, phone, etc.
+    </script>
+</body>
+</html>

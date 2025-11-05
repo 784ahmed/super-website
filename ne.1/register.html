@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Appointment - PixelPioneer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="site min-h-screen font-poppins text-white">
+    <!--
+        Change the background gradient here for all pages:
+        From: bg-gradient-to-br from-purple-500 via-pink-500 to-orange-500
+        To: your-desired-gradient-classes
+    -->
+    <custom-navbar></custom-navbar>
+    
+    <main class="container mx-auto px-4 py-20">
+        <section class="glass-card max-w-2xl mx-auto p-8 rounded-3xl">
+            <h1 class="text-3xl font-bold mb-8 text-center font-playfair">Book Your Design Consultation</h1>
+            <form class="space-y-6">
+                <div>
+                    <label for="fullName" class="block mb-2 font-medium">Full Name</label>
+                    <input type="text" id="fullName" class="w-full glass-input" placeholder="Enter your full name" required>
+                </div>
+                
+                <div>
+                    <label for="email" class="block mb-2 font-medium">Email Address</label>
+                    <input type="email" id="email" class="w-full glass-input" placeholder="your@email.com" required>
+                </div>
+                
+                <div>
+                    <label for="phone" class="block mb-2 font-medium">Phone Number</label>
+                    <input type="tel" id="phone" class="w-full glass-input" placeholder="+1 (555) 123-4567">
+                </div>
+                
+                <div>
+                    <label for="projectType" class="block mb-2 font-medium">Project Type</label>
+                    <select id="projectType" class="w-full glass-input" required>
+                        <option value="">Select project type</option>
+                        <option value="brand-identity">Brand Identity</option>
+                        <option value="web-design">Web Design</option>
+                        <option value="print-design">Print Design</option>
+                        <option value="packaging">Packaging Design</option>
+                        <option value="illustration">Illustration</option>
+                        <option value="social-media">Social Media Design</option>
+                    </select>
+                </div>
+                
+                <div>
+                    <label for="date" class="block mb-2 font-medium">Preferred Date</label>
+                    <input type="date" id="date" class="w-full glass-input" required>
+                </div>
+                
+                <div>
+                    <label for="time" class="block mb-2 font-medium">Preferred Time</label>
+                    <select id="time" class="w-full glass-input" required>
+                        <option value="">Select time slot</option>
+                        <option value="9:00">9:00 AM</option>
+                        <option value="10:00">10:00 AM</option>
+                        <option value="11:00">11:00 AM</option>
+                        <option value="13:00">1:00 PM</option>
+                        <option value="14:00">2:00 PM</option>
+                        <option value="15:00">3:00 PM</option>
+                        <option value="16:00">4:00 PM</option>
+                    </select>
+                </div>
+                
+                <div>
+                    <label for="message" class="block mb-2 font-medium">Tell me about your project</label>
+                    <textarea id="message" rows="4" class="w-full glass-input" placeholder="Describe your project goals, timeline, and any specific requirements..."></textarea>
+                </div>
+                
+                <button type="submit" class="btn-primary w-full text-lg py-3">Book Appointment</button>
+            </form>
+        </section>
+    </main>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+        
+        // Set minimum date to today
+        document.getElementById('date').min = new Date().toISOString().split('T')[0];
+        
+        // Form submission
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Appointment booked successfully! You will receive a confirmation email shortly.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
